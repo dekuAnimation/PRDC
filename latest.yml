@@ -1,8 +1,8 @@
-version: 0.3.0
+version: 0.3.1
 files:
-  - url: Pacific-Rim-Defense-Corps-Launcher-Setup-0.3.0.exe
-    sha512: GTAtfL0/Kql/M2GNID8xVBl9x1c8URUPE3EASdm1BOdhMUTq89KLwJZRmDxDcN65IZ9XrfKOaZMeUJ0uWuXEdg==
-    size: 80645586
-path: Pacific-Rim-Defense-Corps-Launcher-Setup-0.3.0.exe
-sha512: GTAtfL0/Kql/M2GNID8xVBl9x1c8URUPE3EASdm1BOdhMUTq89KLwJZRmDxDcN65IZ9XrfKOaZMeUJ0uWuXEdg==
-releaseDate: '2026-08-27T17:03:37.524Z'
+  - url: Pacific-Rim-Defense-Corps-Launcher-Setup-0.3.1.exe
+    sha512: fVuhcv1kmnWfGqjzDIaHLx/n3BeXp8ll7mRBxrBKrQ2vm8cz7N3RoedFYnwa9J4Rmi5S7eoeZGk/HUMM0qOgiw==
+    size: 80645740
+path: Pacific-Rim-Defense-Corps-Launcher-Setup-0.3.1.exe
+sha512: fVuhcv1kmnWfGqjzDIaHLx/n3BeXp8ll7mRBxrBKrQ2vm8cz7N3RoedFYnwa9J4Rmi5S7eoeZGk/HUMM0qOgiw==
+releaseDate: '2026-08-27T17:40:15.008Z'
